@@ -4,6 +4,9 @@
 <img width="746" height="465" alt="Screenshot 2026-12-03 131746" src="https://github.com/user-attachments/assets/bcc5fc49-5a50-4682-8019-fad011ae4ce4" />
 
 
+<a href="https://github.com/ADiazHernandez/Lifting-Tracker/releases/latest">
+  <img src="https://img.shields.io/badge/Download-Windows-E88A25?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows">
+</a>
 A Python-based desktop application designed to help powerlifters track their strength progression, estimate one-rep maximums, and generate workouts.
 
 ## Project Overview
