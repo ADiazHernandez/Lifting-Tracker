@@ -113,3 +113,9 @@ AI assistance was used for selected portions of the development process, technic
 - Additional exercise tracking
 - Improved workout customization
 - Additional user interface customization
+
+## Testing & Compatibility
+
+Lift Tracker was successfully tested in a separate Windows virtual machine to verify that the packaged application runs independently of the original development environment.
+
+The application was downloaded directly from GitHub Releases, extracted, and successfully launched without requiring a separate Python installation.
