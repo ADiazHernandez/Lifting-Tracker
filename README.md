@@ -85,6 +85,14 @@ Launch the application:
 
     python main.py
 
+### System Requirements
+
+- Windows 10 or Windows 11
+- Python 3 (only required when running from source)
+- A graphical desktop environment
+
+**Note:** Lift Tracker is a desktop GUI application. Headless environments, such as GitHub Codespaces, do not support running the application directly without additional graphical display configuration.
+
 ## Development Experience
 
 Through this project, I expanded my understanding of Python programming by developing a multi-page desktop application. I gained practical experience in object-oriented programming, graphical user interface development, data management, debugging, and software distribution.
